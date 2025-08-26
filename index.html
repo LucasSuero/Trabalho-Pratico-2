@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Auto-Store</title>
+    <link rel="stylesheet" href="Style.css">
+    <link rel="icon" type="image/x-icon" href="https://cdn-icons-png.flaticon.com/512/1104/1104444.png"> 
+    <!--Icone da página na parte superior do navegador-->
+</head>
+<body>
+    <div ID="Titulo">
+    <h1 ID=" Titulo h1">Auto-Store</h1>   <!--Título-->
+    <h2 ID="subtitulo"><sup>Uma página destinada ao mundo automotivo!</sup></h2>  <!--Subtítulo-->
+    </div>
+
+    <div class=BarraNav>
+        <ul>
+            <li><a><strong>Sobre Rodas</a></strong></li>
+            <li><strong>Carros</strong></li>
+            <li><strong>Fale conosco</strong></li>
+        </ul>
+    </div>
+
+    <div id="apresentacao"><!--Divisões na página-->
+        <p>Bem-vindo à <strong>Sobre Rodas</strong><!--Deixa em negrito-->, onde  você encontra os principais tópicos relacionados à veículos automotivos</p>  <!--parágrafo-->
+    </div>
+
+    <div ID="imagem">
+    <!--imagem em link-->
+    <img src="https://strikebrasil.com/wp-content/uploads/2023/11/tipos-de-veiculos-automotivos-1024x295.png" width="1024" height="295" alt="Categorias e seus respectivos veiculos"> <!--largura/altura-->
+    </div>
+<div class="container">
+    <div class="categoria">
+        <h3>Categorias, e seus veículos mais vendidos:</h3>
+    <ul>    <!--lista não ordenadas-->
+        <li>Hatches.</li>
+        <ol> <!--lista ordenadas-->
+            <li>Volkswagen Polo</li><!--item de uma lista-->
+            <li>Fiat Argo</li>
+            <li>Hyundai HB20</li>
+        </ol>
+        <li>Sedans.</li>
+        <ol>
+            <li>Toyota Corolla</li>
+            <li>Volkswagen Virtus</li>
+            <li>Fiat Cronos</li>
+        </ol>
+        <li>Picapes.</li>
+        <ol>
+            <li>Fiat Strada</li>
+            <li>Volkswagen Saveiro</li>
+            <li>Toyota Hilux</li>
+        </ol>
+        <li>SUVs</li>
+        <ol>
+            <li>Volkswagen T-Cross</li>
+            <li>Hyundai Creta</li>
+            <li>Honda HR-V</li>
+        </ol>
+    </ul>
+    </div>
+
+    <div class="tabela">
+        <h3>Promoções da semana:</h3>
+        <table>
+            <thead><!--cabeçalho-->
+            <tr><!--linha-->
+                <th>Carro</th> <!--celulas-->
+                <th>Tabela Fipe</th>
+                <th>Preço</th>
+            </tr>
+            </thead>
+            <tbody><!--corpo-->
+            <tr>
+                <td>Volkswagen Polo</td>
+                <td>R$ 82.189,00</td>
+                <td>R$ 78.298,00</td>
+            </tr>
+            <tr>
+                <td>Toyota Corolla</td>
+                <td>R$ 130.402,00</td>
+                <td>R$ 122.590,00</td>
+            </tr>
+            <tr>
+                <td>Fiat Strada</td>
+                <td>R$ 84.302,00</td>
+                <td>R$ 79.107,00</td>
+            </tr>
+            <tr>
+                <td>Volkswagen T-Cross</td>
+                <td>R$ 129.215,00</td>
+                <td>R$ 119.302,00</td>
+            </tr>
+            </tbody>
+            <tfoot><!--rodapé-->
+                <tr>
+                   <td colspan="3"><!--permite que estenda pelas colunas-->Aceitamos seu veiculo usado como parte das negociações</td>
+                </tr>
+            </tfoot>
+
+        </table>
+    </div>
+
+    <div class="faleConosco">
+        <h3>Fale Conosco</h3>
+        <form><!--formulário-->
+            <label for="nome">Nome: <br></label>  <!--campo de texto (nome)-->
+            <input type="text" id="nome" name="nome">
+        </form>
+        <form> 
+            <label for="email">E-mail: <br></label><!--campo de e-mail-->
+            <input type="email" id="email" name="email">
+        </form>
+        <form>
+            <label for="idade">Idade: <br></label>
+            <input type="number" id="idade" name="idade" min="18" max="100" required> 
+        </form>
+        <form>
+            <label for="telefone">Telefone: <br></label>
+            <input type="text" id="telefone" name="telefone" pattern="[0-9]{10}">
+        </form>
+            <label for="assunto">Assunto: <br></label> <!--campo de seleção-->
+            <select id="assunto" name="assunto">
+                <option value="compra">Compra de carro</option><!--opção de seleção-->
+                <option value="tirarDuvida">Tirar duvidas</option>
+                <option value="suporte">Suporte</option>
+            </select><br><br>
+        <button type="submit">Enviar</button> <!--botão de envio-->
+    </div>
+</div>
+    <h4><a href="https://quatrorodas.abril.com.br/">Portal de notícias automobilísticas recomendado</a></h4>
+    <!--link para página externa-->
+   
+</body>
+</html>
